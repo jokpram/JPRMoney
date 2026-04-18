@@ -1,0 +1,4 @@
+com.joko.financeapp.test.app-updated_navigation_xml-0 C:\KALIADMIN\financeapp\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.joko.financeapp.test.app-packageDebugAndroidTestResources-1 C:\KALIADMIN\financeapp\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.joko.financeapp.test.app-packageDebugAndroidTestResources-2 C:\KALIADMIN\financeapp\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.joko.financeapp.test.app-debugAndroidTest-3 C:\KALIADMIN\financeapp\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

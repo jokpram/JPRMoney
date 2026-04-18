@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.joko.financeapp-debug-3:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.joko.financeapp-main-5:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-anydpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.joko.financeapp-debug-3:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.joko.financeapp-main-5:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-anydpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\drawable_ic_launcher_foreground_text.png.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\drawable\\ic_launcher_foreground_text.png"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-debug-3:\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\ASUS\\.gradle\\daemon\\9.3.1\\com.joko.financeapp-main-5:\\mipmap-xxxhdpi\\ic_launcher.webp"
+    }
+]
